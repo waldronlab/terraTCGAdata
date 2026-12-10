@@ -186,7 +186,7 @@ getTCGAdatalist <-
     nwspace <- paste0(namespace, "/", workspace)
     if (verbose)
         message("Using namespace/workspace: ", nwspace)
-    dlist <- structure(vector("list", length(assayNames)), .Names = assayNames)
+    dlist <- structure(vector("list", length(assayNames)), names = assayNames)
     for (assay in assayNames) {
         dlist[[assay]] <-
             getAssayData(
